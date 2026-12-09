@@ -1,0 +1,34 @@
+{
+  "name": "grill-and-goal-kit",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Cross-harness clean-room /grill-me and /goal (with Node.js Stop Hook, --verify gate, stuck-loop recovery, and outer fresh-context runner) for WorkBuddy, CodeBuddy, and Claude Code.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "goal-runner": "./scripts/goal-runner.cjs"
+  },
+  "scripts": {
+    "test": "node tests/goal-loop.test.cjs",
+    "goal:run": "node scripts/goal-runner.cjs",
+    "install:workbuddy": "node scripts/install.cjs --target workbuddy",
+    "install:codebuddy": "node scripts/install.cjs --target codebuddy",
+    "install:claude": "node scripts/install.cjs --target claude",
+    "install:all": "node scripts/install.cjs --target all",
+    "uninstall": "node scripts/install.cjs --target all --uninstall"
+  },
+  "keywords": [
+    "ai-agent",
+    "harness",
+    "workbuddy",
+    "codebuddy",
+    "claude-code",
+    "grill-me",
+    "goal-loop",
+    "ralph-loop",
+    "skills",
+    "hooks"
+  ]
+}

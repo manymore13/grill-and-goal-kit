@@ -1,0 +1,9 @@
+{
+  "name": "grill-and-goal-kit",
+  "version": "0.1.0",
+  "description": "Clean-room cross-harness /grill-me and /goal (with Node.js Stop Hook, --verify gate, and outer loop runner) for WorkBuddy, CodeBuddy, and Claude Code.",
+  "license": "MIT",
+  "commands": "./commands",
+  "skills": "./skills",
+  "hooks": "./hooks/hooks.codebuddy.json"
+}

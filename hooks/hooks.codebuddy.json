@@ -1,0 +1,16 @@
+{
+  "description": "Stop hook engine for /goal autonomous verification loop (CodeBuddy / WorkBuddy plugin)",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CODEBUDDY_PLUGIN_ROOT}/hooks/stop-hook.cjs\"",
+            "timeout": 240
+          }
+        ]
+      }
+    ]
+  }
+}
